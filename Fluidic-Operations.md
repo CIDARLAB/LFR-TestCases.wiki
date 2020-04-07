@@ -1,0 +1,16 @@
+# Fluidic Operations
+
+While structural descriptions form the basis of all LFR design descriptions, Fluidic Interaction based descriptions would simplify the burden on the designer and guide the architecture synthesis process.
+
+LFR has 5 classes of Fluidic Interactions, each described by one of the mathematical operators: `+ - / * %` and the `storage` primitive. Together, these operators and primitive describe set of these operations cover the fluidic interactions that might be used in an assay.
+
+| Operator 	| Fluidic Interaction 	| Description                                                                     	|
+|----------	|---------------------	|---------------------------------------------------------------------------------	|
+| `+`      	| MIX                 	| This operator describes the mixing of two different fluids into a single fluid  	|
+| `-`      	| SIEVE               	| This operator describes the separation of a fluid into **N** different fluids   	|
+| `*`      	| DILUTE/CONCENTRATE  	| This operator describes the change in concentration of a given fluid            	|
+| `/`      	| DIVIDE              	| This operator describes the division of the one fluid into **N** similar fluids 	|
+| `%`      	| METER/SAMPLE        	| This operator describes a change of volume for a fluid                          	|
+
+
+Finally the `storage` type of a primitive indicates to the compiler that any fluid primitive connecting to the element has a temporal property associated with. Unless designs want pneumatic logic to execute a clock signal, they **DO NOT NEED TO WORRY** about giving any temporal specification. In most cases this will be performed by an electronic system (which should not be specified in LFR).
