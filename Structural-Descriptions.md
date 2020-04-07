@@ -20,13 +20,18 @@ there are 4 cases for how the connectivity is defined:
 
 ### When size(inputs) == size(outputs)
 
+![One to One](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_one.png)
+
+![N to N](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_one_bus.png)
 
 ### When size(inputs) < size(outputs)
+![One to N](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_n.png)
 
+![N to M](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_l_m.png)
 
 ### When size(inputs) > size(outputs)
+![N to One](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_one.png)
 
-
-
+![N to M](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_g_m.png)
 
 
