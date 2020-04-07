@@ -8,7 +8,7 @@ The structural primitives consist of `finput`, `foutput` , `flow` and `control` 
 
 ## Operations
 
-The `AFTER` operation is currently the only operator that is defined as a structural operator. This operation can be implemented using the `assign` statement. The `assign` statement allows the user to stitch together different fluidic elements and describe their connectivity. Almost every design will necessitate the use of an `assign` statement. 
+The `CONNECT` operation is currently the only operator that is defined as a structural operator. This operation can be implemented using the `assign` statement. The `assign` statement allows the user to stitch together different fluidic elements and describe their connectivity. Almost every design will necessitate the use of an `assign` statement. 
 
 There are some basic rules as to how an `assign` statement stitches together different structural primitives and creates the connectivity. Because the `assign` statement has the following format:
 
