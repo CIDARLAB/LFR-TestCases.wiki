@@ -20,17 +20,31 @@ there are 4 cases for how the connectivity is defined:
 
 ### When size(inputs) == size(outputs)
 
+In the case where the number of input elements are equal to the number of outputs, the compiler creates a 1-1 link between all the elements. The base case is seen below:
+
 ![One to One](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_one.png)
+
+The extended case where it applies for more than 1 element is seen below:
 
 ![N to N](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_one_bus.png)
 
 ### When size(inputs) < size(outputs)
+
+When the size of inputs in not equal the size of outputs, each of the input elements creates a link to one of the outputs. The case with a single input and multiple outputs is shown below:
+
 ![One to N](/CIDARLAB/LFR-TestCases/wiki/img/assign/one_n.png)
+
+The extended case where the condition `size(inputs) < size(outputs)` holds:
 
 ![N to M](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_l_m.png)
 
 ### When size(inputs) > size(outputs)
+
+When the size of inputs in not equal the size of outputs, each of the input elements creates a link to one of the outputs. The case with multiple inputs and a single output is shown below:
+
 ![N to One](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_one.png)
+
+The extended case where the condition `size(inputs) > size(outputs)` holds:
 
 ![N to M](/CIDARLAB/LFR-TestCases/wiki/img/assign/n_g_m.png)
 
