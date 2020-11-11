@@ -47,9 +47,12 @@ In order to simplify the specification and allow for the reusability of the LFR 
 
 ## Instantiation
 
-`import <module_name>;
+
 
 ```
+`import <module_name>;
+
+
 module(...);
 
 ...
