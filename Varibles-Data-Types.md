@@ -15,10 +15,11 @@ In order to describe the entire microfluidic architecture, it is necessary to ha
 - Storage `storage`
 - Flow elements `flow`
 - Control Elements `control`
+- Pump elements `pump`
 
 ## Vector Declarations
 
-LFR allows the user to create vectors of any type of variables. Vectors allow the users to easily scale the design complexity and describe parallel fluidic operations. The syntax for declaring a vector is given below:
+LFR allows the user to create vectors of any type of variable. Vectors allow the users to easily scale the design complexity and describe parallel fluidic operations. The syntax for declaring a vector is given below:
 
 ```
 <data_type> [<start_index>:<end_index>] <variable_name>;
@@ -51,3 +52,4 @@ LFR allows the user to describe pseudo-vectors concatenations. Concatenations DO
 | `storage` 	| Storage Microfluidic Element 	|         	|
 | `flow`    	| Flow Microfluidic Element    	|         	|
 | `control` 	| Control Microfluidic Element 	|         	|
+| `pump`.       | Pump Microfluidic Element     |               |
