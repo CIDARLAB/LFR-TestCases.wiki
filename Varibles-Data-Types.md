@@ -52,4 +52,4 @@ LFR allows the user to describe pseudo-vectors concatenations. Concatenations DO
 | `storage` 	| Storage Microfluidic Element 	|         	|
 | `flow`    	| Flow Microfluidic Element    	|         	|
 | `control` 	| Control Microfluidic Element 	|         	|
-| `pump`.       | Pump Microfluidic Element     |               |
+| `pump`        | Pump Microfluidic Element     |               |
